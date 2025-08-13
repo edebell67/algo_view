@@ -1,0 +1,22 @@
+{
+    "name": "Agent-0001",
+    "description": "A portfolio balancing agent that pauses at equilibrium.",
+    "params": {
+        "balance_tolerance": 0
+    },
+    "states": {
+        "long_imbalance": {
+            "strategy": "Strategy 00BS",
+            "trade_restriction": "Sell Only",
+            "pause_mode": "no_pause"
+        },
+        "short_imbalance": {
+            "strategy": "Strategy 00BS",
+            "trade_restriction": "Buy Only",
+            "pause_mode": "no_pause"
+        },
+        "equilibrium": {
+            "pause_mode": "manual_pause"
+        }
+    }
+}
