@@ -1,0 +1,72 @@
+bp: Ask=1.27178, Bid=1.27168
+2025-08-24 23:24:00 - urllib3.connectionpool - DEBUG - connectionpool:243 - Starting new HTTP connection (1): 127.0.0.1:8000
+2025-08-24 23:24:00 - urllib3.connectionpool - DEBUG - connectionpool:546 - http://127.0.0.1:8000 "GET /api/vw_000_fx_quotes?db=tradedb_sim HTTP/11" 200 391
+2025-08-24 23:24:00 - algo_viewer.tradepanel.trade_engine.TradeManager - DEBUG - trade_engine:1322 - Updated forex for gbp: Ask=1.27178, Bid=1.27168
+2025-08-24 23:24:02 - urllib3.connectionpool - DEBUG - connectionpool:243 - Starting new HTTP connection (1): 127.0.0.1:8000
+2025-08-24 23:24:03 - urllib3.connectionpool - DEBUG - connectionpool:546 - http://127.0.0.1:8000 "GET /api/vw_000_fx_quotes?db=tradedb_sim HTTP/11" 200 391
+2025-08-24 23:24:03 - algo_viewer.tradepanel.trade_engine.TradeManager - DEBUG - trade_engine:1322 - Updated forex for gbp: Ask=1.27178, Bid=1.27168
+2025-08-24 23:24:05 - urllib3.connectionpool - DEBUG - connectionpool:243 - Starting new HTTP connection (1): 127.0.0.1:8000
+2025-08-24 23:24:05 - urllib3.connectionpool - DEBUG - connectionpool:546 - http://127.0.0.1:8000 "GET /api/vw_000_fx_quotes?db=tradedb_sim HTTP/11" 200 391
+2025-08-24 23:24:05 - algo_viewer.tradepanel.trade_engine.TradeManager - DEBUG - trade_engine:1322 - Updated forex for gbp: Ask=1.27178, Bid=1.27168
+2025-08-24 23:24:07 - urllib3.connectionpool - DEBUG - connectionpool:243 - Starting new HTTP connection (1): 127.0.0.1:8000
+2025-08-24 23:24:07 - urllib3.connectionpool - DEBUG - connectionpool:546 - http://127.0.0.1:8000 "GET /api/vw_000_fx_quotes?db=tradedb_sim HTTP/11" 200 391
+2025-08-24 23:24:07 - algo_viewer.tradepanel.trade_engine.TradeManager - DEBUG - trade_engine:1322 - Updated forex for gbp: Ask=1.27178, Bid=1.27168
+2025-08-24 23:24:09 - urllib3.connectionpool - DEBUG - connectionpool:243 - Starting new HTTP connection (1): 127.0.0.1:8000
+2025-08-24 23:24:09 - urllib3.connectionpool - DEBUG - connectionpool:546 - http://127.0.0.1:8000 "GET /api/vw_000_fx_quotes?db=tradedb_sim HTTP/11" 200 391
+2025-08-24 23:24:09 - algo_viewer.tradepanel.trade_engine.TradeManager - DEBUG - trade_engine:1322 - Updated forex for gbp: Ask=1.27189, Bid=1.27179
+2025-08-24 23:24:11 - urllib3.connectionpool - DEBUG - connectionpool:243 - Starting new HTTP connection (1): 127.0.0.1:8000
+2025-08-24 23:24:11 - urllib3.connectionpool - DEBUG - connectionpool:546 - http://127.0.0.1:8000 "GET /api/vw_000_fx_quotes?db=tradedb_sim HTTP/11" 200 391
+2025-08-24 23:24:11 - algo_viewer.tradepanel.trade_engine.TradeManager - DEBUG - trade_engine:1322 - Updated forex for gbp: Ask=1.27189, Bid=1.27179
+2025-08-24 23:24:13 - algo_viewer.tradepanel.ui.main_window - DEBUG - main_window:949 - Auto-refresh: Sending refresh request to worker. Interval: 30s
+2025-08-24 23:24:13 - algo_viewer.tradepanel.ui.main_window.TradeWorker - DEBUG - main_window:53 - TradeWorker: Processing refresh_data task.
+2025-08-24 23:24:13 - algo_viewer.tradepanel.trade_engine.TradeManager - INFO - trade_engine:343 - Starting data refresh cycle. Fetch new: True
+2025-08-24 23:24:13 - urllib3.connectionpool - DEBUG - connectionpool:243 - Starting new HTTP connection (1): 127.0.0.1:8000
+2025-08-24 23:24:13 - urllib3.connectionpool - DEBUG - connectionpool:546 - http://127.0.0.1:8000 "GET /api/vwcombined_trades_open?db=tradedb_sim&product=gbp&created_gt=2025-08-24+23%3A04%3A14&page=1&page_size=500 HTTP/11" 200 114715
+2025-08-24 23:24:13 - urllib3.connectionpool - DEBUG - connectionpool:243 - Starting new HTTP connection (1): 127.0.0.1:8000
+2025-08-24 23:24:13 - urllib3.connectionpool - DEBUG - connectionpool:546 - http://127.0.0.1:8000 "GET /api/vwcombined_trades_closed?db=tradedb_sim&product=gbp&created_gt=2025-08-24+23%3A04%3A14&page=1&page_size=500 HTTP/11" 200 41004
+2025-08-24 23:24:13 - urllib3.connectionpool - DEBUG - connectionpool:243 - Starting new HTTP connection (1): 127.0.0.1:8000
+2025-08-24 23:24:13 - urllib3.connectionpool - DEBUG - connectionpool:243 - Starting new HTTP connection (1): 127.0.0.1:8000
+2025-08-24 23:24:13 - urllib3.connectionpool - DEBUG - connectionpool:546 - http://127.0.0.1:8000 "GET /api/vw_104_TradeSummaryLog_120min?db=tradedb_sim&ordering=-current_datetime HTTP/11" 200 45315
+2025-08-24 23:24:13 - algo_viewer.tradepanel.trade_engine.TradeManager - DEBUG - trade_engine:388 - Fetched open_data (raw): (122, 40), empty: False
+2025-08-24 23:24:13 - algo_viewer.tradepanel.trade_engine.TradeManager - DEBUG - trade_engine:389 - Fetched closed_data (raw): (40, 41), empty: False
+2025-08-24 23:24:13 - algo_viewer.tradepanel.trade_engine.TradeManager - DEBUG - trade_engine:397 - Preprocessed open_data: (122, 40), empty: False
+2025-08-24 23:24:13 - urllib3.connectionpool - DEBUG - connectionpool:546 - http://127.0.0.1:8000 "GET /api/vw_000_fx_quotes?db=tradedb_sim HTTP/11" 200 391
+2025-08-24 23:24:13 - algo_viewer.tradepanel.trade_engine.TradeManager - DEBUG - trade_engine:398 - Preprocessed closed_data: (40, 41), empty: False
+2025-08-24 23:24:14 - algo_viewer.tradepanel.trade_engine.TradeManager - DEBUG - trade_engine:1322 - Updated forex for gbp: Ask=1.27189, Bid=1.27179
+2025-08-24 23:24:14 - algo_viewer.tradepanel.trade_engine.TradeManager - DEBUG - trade_engine:403 - After filtering - processed_open_data: (122, 40), empty: False
+2025-08-24 23:24:14 - algo_viewer.tradepanel.trade_engine.TradeManager - DEBUG - trade_engine:404 - After filtering - processed_closed_data: (40, 41), empty: False
+2025-08-24 23:24:14 - algo_viewer.tradepanel.trade_engine.TradeManager - DEBUG - trade_engine:406 - Filtered processed_open_data: (122, 40), empty: False
+2025-08-24 23:24:14 -C:\Users\edebe\eds\algo_viewer\logs\logfile.txt algo_viewer.tradepanel.trade_engine.TradeManager - DEBUG - trade_engine:407 - Filtered processed_closed_data: (40, 41), empty: False
+2025-08-24 23:24:14 - algo_viewer.tradepanel.snapshots - DEBUG - snapshots:143 - Snapshot captured: {'Time_Range': '2025-08-24 (21:24 - 23:24)', 'Buy_Open_Trade': 41, 'Buy_Open_Positive_Trades': 11, 'Buy_Open_Net_Return': 0.0, 'Buy_Open_Alt_Net_Return': 0.0, 'Buy_Closed_Trade': 40, 'Buy_Closed_Positive_Trades': 40, 'Sell_Open_Trade': 81, 'Sell_Open_Positive_Trades': 8, 'Sell_Open_Net_Return': 63.00000000001084, 'Sell_Open_Alt_Net_Return': -113.00000000000975, 'Sell_Closed_Trade': 0, 'Sell_Closed_Positive_Trades': 0, 'Latest_Price': 1.27184, 'signal': 'B', 'open_diff': -40, 'percent_diff': 16, 'pos_diff': 3, 'historic_open_diff_capture': -16}. Total: 178
+2025-08-24 23:24:14 - algo_viewer.tradepanel.trade_engine.TradeManager - INFO - trade_engine:710 - TRAILSL HIT for 1756073053997: P/L 63.00 < 72.75
+2025-08-24 23:24:14 - algo_viewer.tradepanel.trade_engine.TradeManager - DEBUG - trade_engine:1542 - CSV not generated for trade 1756073053997 event close due to rule: no csv
+2025-08-24 23:24:14 - algo_viewer.tradepanel.trade_engine.TradeManager - INFO - trade_engine:1253 - Closed SELL for GBP (AppID: 1756073053997). Ret: 63.00000000001084
+2025-08-24 23:24:14 - algo_viewer.tradepanel.trade_engine.TradeManager - DEBUG - trade_engine:1433 - Sending 1 lifecycle event(s) type 'close' to http://127.0.0.1:8000/api/trade_lifecycle_snapshots
+2025-08-24 23:24:14 - urllib3.connectionpool - DEBUG - connectionpool:243 - Starting new HTTP connection (1): 127.0.0.1:8000
+2025-08-24 23:24:14 - urllib3.connectionpool - DEBUG - connectionpool:546 - http://127.0.0.1:8000 "POST /api/trade_lifecycle_snapshots?db=tradedb_sim HTTP/11" 200 35
+2025-08-24 23:24:14 - algo_viewer.tradepanel.api - INFO - api:134 - POST http://127.0.0.1:8000/api/trade_lifecycle_snapshots?db=tradedb_sim OK (200)
+2025-08-24 23:24:14 - algo_viewer.tradepanel.trade_engine.TradeManager - INFO - trade_engine:1437 - Successfully sent 1 lifecycle event(s) type 'close'.
+2025-08-24 23:24:14 - algo_viewer.tradepanel.ui.main_window - DEBUG - main_window:972 - Updating stats display (left panel)...
+2025-08-24 23:24:14 - algo_viewer.tradepanel.ui.main_window - DEBUG - main_window:989 - Processed open data shape: (122, 40)
+2025-08-24 23:24:14 - algo_viewer.tradepanel.ui.main_window - DEBUG - main_window:990 - Processed closed data shape: (40, 41)
+2025-08-24 23:24:14 - algo_viewer.tradepanel.ui.main_window - DEBUG - main_window:1063 - Attempting to create BlockDisplayWidget for block 0...
+DEBUG: Block 0 - open_data_block shape: (122, 40)
+DEBUG: Block 0 - closed_data_block shape: (40, 41)
+DEBUG: Block 0 - buy_open_df shape: (41, 40)
+DEBUG: Block 0 - sell_open_df shape: (81, 40)
+DEBUG: Block 0 - buy_closed_df shape: (40, 41)
+DEBUG: Block 0 - sell_closed_df shape: (0, 41)
+2025-08-24 23:24:14 - algo_viewer.tradepanel.ui.main_window - DEBUG - main_window:1069 - BlockDisplayWidget 0 created. Attempting to pack...
+2025-08-24 23:24:14 - algo_viewer.tradepanel.ui.main_window - DEBUG - main_window:1072 - BlockDisplayWidget 0 packed. Total widgets: 1
+2025-08-24 23:24:14 - algo_viewer.tradepanel.ui.main_window - DEBUG - main_window:1063 - Attempting to create BlockDisplayWidget for block 1...
+DEBUG: Block 1 - open_data_block shape: (0, 40)
+DEBUG: Block 1 - closed_data_block shape: (0, 41)
+DEBUG: Block 1 - buy_open_df shape: (0, 0)
+DEBUG: Block 1 - sell_open_df shape: (0, 0)
+DEBUG: Block 1 - buy_closed_df shape: (0, 0)
+DEBUG: Block 1 - sell_closed_df shape: (0, 0)
+2025-08-24 23:24:14 - algo_viewer.tradepanel.ui.main_window - DEBUG - main_window:1069 - BlockDisplayWidget 1 created. Attempting to pack...
+2025-08-24 23:24:14 - algo_viewer.tradepanel.ui.main_window - DEBUG - main_window:1072 - BlockDisplayWidget 1 packed. Total widgets: 2
+2025-08-24 23:24:14 - algo_viewer.tradepanel.ui.main_window - DEBUG - main_window:1081 - Stats display updated. Created 2 block widgets.
+2025-08-24 23:24:14 - algo_viewer.tradepanel.ui.main_window - DEBUG - main_window:1084 - Updating product trade panel...
+2025-08-24 23:24:24 - urllib3.connectionpool - DEBUG - connectionpool:243 - Starting new HTTP connection (1): 127.0.0.1:8000

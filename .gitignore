@@ -3,3 +3,11 @@ __pycache__/
 *.log
 .env
 .vscode/
+build/
+dist/
+*.spec
+exports/
+*.lock
+event_log.jsonl
+*.zip
+*.bak
